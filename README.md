@@ -41,3 +41,47 @@ The model shows exceptional performance in almost all classes. The primary "conf
 ├── evaluate.py         # Performance metrics and Confusion Matrix generator
 ├── predict.py          # Single image inference script
 └── requirements.txt    # Project dependencies
+```
+
+## 💻 Installation & Usage
+### 1.**Clone the repository**
+```bash
+    git clone [https://github.com/tu-usuario/DefectsClassifier.git](https://github.com/tu-usuario/DefectsClassifier.git)
+    cd DefectsClassifier
+```
+
+### 2.**Dataset preparation**
+1. Download the NEU Surface Defect Database.
+2. Place it in the data/ folder following this structure:
+```text
+    data/NEU-DET/
+    ├── train/images/
+    │   ├── crazing/
+    │   ├── inclusion/
+    │   └── ...
+    └── validation/images/
+        └── ...
+```
+### 3.**Environment Setup:**
+   It is recommended to use **Python 3.8** or higher with a virtual environment:
+   ```bash
+   python -m venv env
+   source env/bin/activate
+   ```
+### 4.**Install Dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+### 5.**Run the project:**
+   * To train the model:
+```bash
+   python train.py
+   ```
+   * To generate Metrics & Confusion Matrix
+```bash
+    python evaluate.py
+   ```
+   * To run visual inference on a random image:
+```bash
+    python predict.py
+   ```
