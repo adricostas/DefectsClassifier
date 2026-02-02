@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & Models (No subas el dataset ni los pesos pesados)
+data/
+*.pth
+
+# OS
+.DS_Store
